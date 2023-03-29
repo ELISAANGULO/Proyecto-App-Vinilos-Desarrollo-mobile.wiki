@@ -1,6 +1,6 @@
 #### INTEGRANTES
-
-
+* [Integrantes Equipo](Integrantes)
+* [Contrato](Contrato)
 -------------------------------------
 #### SPRINT-1
 
