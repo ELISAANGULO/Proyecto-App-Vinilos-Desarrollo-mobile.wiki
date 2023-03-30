@@ -21,7 +21,7 @@ Se utilizará como marco de trabajo ágil **SCRUM,** teniendo en cuenta los sigu
 
 **_Toma de decisiones:_** Se espera que las decisiones se realicen en conjunto y de forma democrática, equitativa e inclusiva. 
 
-**_Frecuencia de las reuniones:_ ** Las reuniones se realizarán de lunes a viernes de las 18:30 hasta 19:00 h a través del canal de Teams.  
+_**Frecuencia de las reuniones:**_ Las reuniones se realizarán de lunes a viernes de las 18:30 hasta 19:00 h a través del canal de Teams.  
 
 **_Metodología de las reuniones:_** Se espera que cada integrante del equipo realice una revisión anticipada de los temas que se realizaran semanalmente, de esta manera las reuniones serán efectivas y se evite la procrastinación.  
 
