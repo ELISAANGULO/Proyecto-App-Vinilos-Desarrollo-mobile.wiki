@@ -26,7 +26,7 @@ _Frecuencia de las reuniones:_ Las reuniones se realizarán de lunes a viernes d
 _Metodología de las reuniones:_ Se espera que cada integrante del equipo realice una revisión anticipada de los temas que se realizaran semanalmente, de esta manera las reuniones serán efectivas y se evite la procrastinación.  
 
 
-_Forma de gestionar: _
+_Forma de gestionar:_
 * Seguimiento de tareas: Tablero de Kanban y revisión de pares 
 * Marco de trabajo: Metodología ágil SCRUM 
 * Documentación: Wiki en GitHub 
