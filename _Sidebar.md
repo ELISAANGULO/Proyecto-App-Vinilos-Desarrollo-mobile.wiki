@@ -5,6 +5,13 @@
 -------------------------------------
 #### INCEPTION
 
+* [Sesiones síncronas](https://github.com/dlariosuniandes/misw4203-ingenieria-de-software-para-aplicaciones-moviles-2021-15/wiki/Workflow)
+
+* [Product backlog](https://github.com/dlariosuniandes/misw4203-ingenieria-de-software-para-aplicaciones-moviles-2021-15/wiki/Workflow)
+
+* [Diseño de UI](https://github.com/dlariosuniandes/misw4203-ingenieria-de-software-para-aplicaciones-moviles-2021-15/wiki/Workflow)
+
+*  [Retrospectiva](https://github.com/dlariosuniandes/misw4203-ingenieria-de-software-para-aplicaciones-moviles-2021-15/wiki/Workflow)
 
 -------------------------------------
 #### SPRINT-1
