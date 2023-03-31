@@ -6,9 +6,9 @@
 
 | ID          | Historia de usuario | PHU | Sprint | Tareas | Responsable |
 | ----------- | ------------------- | --- | ------ | ------ | ----------- |
-| HU01 | Consultar Catalogo de albumes | 5 | 1 | Generación de la vista UI | Camilo | 
+| HU01 | Consultar Catalogo de álbumes | 5 | 1 | Generación de la vista UI | Camilo | 
 ||||| Integración de la vista al modelo funcional en Figma | Todo el equipo |
-||||| Crear la relación de la canción al album | Camilo |
+||||| Crear la relación de la canción al álbum | Camilo |
 ||||| Integración entre backend, modelo y vista | Camilo |
 ||||| Pruebas funcionales | Camilo |
 ||||| Pull Request de la rama feature a develop | Camilo |
@@ -18,15 +18,26 @@
 ||||| Integración entre backend, modelo y vista | Camilo |
 ||||| Pruebas funcionales | Camilo |
 ||||| Pull Request de la rama feature a develop | Camilo |
-| HU05 | Consultar listad | 7| 1 |Consultar listado de coleccionistas| nathanbelt23UniAndes | 
+| HU03 | Consultar listado de artistas | 7| 1 |Consultar listado de artistas| Elisa| 
 ||||| Integración de la vista al modelo funcional en Figma | Todo el equipo |
-||||| Vista de consulta de colleccionistas | nathanbelt23UniAndes|
+||||| Crear la relación de la vista a los artistas | Elisa|
+||||| Vista de consulta de artistas| Elisa|
+||||| Crear integración del backend y el frontend para concatenar el modelo y la vista | Elisa|
+||||| Pruebas funcionales | Elisa|
+| HU04 | Consultar información detallada de los artistas | 5| 2 |Generar la vista de UI| Elisa| 
+||||| Integración de la vista al modelo funcional en Figma | Todo el equipo |
+||||| Obtener el detalle de los artistas desde el Backend | Elisa|
+||||| Crear integración del backend y el frontend para concatenar el modelo y la vista | Elisa|
+||||| Pruebas funcionales | Elisa|
+| HU05 | Consultar listado de coleccionistas | 7| 1 |Consultar listado de coleccionistas| nathanbelt23UniAndes | 
+||||| Integración de la vista al modelo funcional en Figma | Todo el equipo |
+||||| Vista de consulta de coleccionistas | nathanbelt23UniAndes|
 ||||| Conexion backend y vista (MVVM) | nathanbelt23UniAndes|
 ||||| Pruebas funcionales | nathanbelt23UniAndes|
 ||||| Despliegue | nathanbelt23UniAndes|
-| HU06 | Consultar listad | 5| 1 |Consultar informacion detallado de coleccionista| nathanbelt23UniAndes | 
+| HU06 | Consultar información coleccionista| 5| 1 |Consultar información detallado de coleccionista| nathanbelt23UniAndes | 
 ||||| Integración de la vista al modelo funcional en Figma | Todo el equipo |
-||||| Vista de consulta de colleccionistas | nathanbelt23UniAndes|
+||||| Vista de consulta de coleccionistas | nathanbelt23UniAndes|
 ||||| Conexion backend y vista (MVVM) | nathanbelt23UniAndes|
 ||||| Pruebas funcionales | nathanbelt23UniAndes|
 ||||| Despliegue  | nathanbelt23UniAndes|
