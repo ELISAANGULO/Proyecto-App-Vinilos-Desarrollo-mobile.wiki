@@ -7,4 +7,5 @@
 | ID          | Historia de usuario | PHU | Sprint | Tareas | Responsable |
 | ----------- | ------------------- | --- | ------ | ------ | ----------- |
 | HU01 | Consultar Catalogo de albumes | 5 | 1 | Generación de la vista UI | Camilo | 
+||||| Tarea 2 | Camilo |
 
