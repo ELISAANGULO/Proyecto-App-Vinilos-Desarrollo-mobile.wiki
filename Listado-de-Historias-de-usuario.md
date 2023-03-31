@@ -7,7 +7,7 @@
 | ID          | Historia de usuario | PHU | Sprint | Tareas | Responsable |
 | ----------- | ------------------- | --- | ------ | ------ | ----------- |
 | HU01 | Consultar Catalogo de albumes | 5 | 1 | Generación de la vista UI | Camilo | 
-||||| Integración de la vista al modelo funcional en Figma | Camilo |
+||||| Integración de la vista al modelo funcional en Figma | Todo el equipo |
 ||||| Crear la relación de la canción al album | Camilo |
 ||||| Integración entre backend, modelo y vista | Camilo |
 ||||| Pruebas funcionales | Camilo |
