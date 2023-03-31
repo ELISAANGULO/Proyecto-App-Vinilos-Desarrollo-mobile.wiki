@@ -5,34 +5,34 @@
 -------------------------------------
 #### INCEPTION
 
-* [Sesiones síncronas](https://github.com/dlariosuniandes/misw4203-ingenieria-de-software-para-aplicaciones-moviles-2021-15/wiki/Workflow)
+* [Sesiones síncronas](sesiones-sincronicas-1)
 * [Product backlog](Listado-de-Historias-de-usuario)
-* [Diseño de UI](https://github.com/dlariosuniandes/misw4203-ingenieria-de-software-para-aplicaciones-moviles-2021-15/wiki/Workflow)
-*  [Retrospectiva](https://github.com/dlariosuniandes/misw4203-ingenieria-de-software-para-aplicaciones-moviles-2021-15/wiki/Workflow)
+* [Diseño de UI](diseno-ui)
+*  [Retrospectiva](retrospectiva-general)
 
 -------------------------------------
 #### SPRINT-1
-* [Sesiones síncronas](https://github.com/ELISAANGULO/Proyecto-App-Vinilos-Desarrollo-mobile)
-* [Diseño arquitectonico](https://github.com/ELISAANGULO/Proyecto-App-Vinilos-Desarrollo-mobile)
-* [Estrategia de pruebas](https://github.com/ELISAANGULO/Proyecto-App-Vinilos-Desarrollo-mobile)
-* [Resultado de estrategia de pruebas](https://github.com/ELISAANGULO/Proyecto-App-Vinilos-Desarrollo-mobile)
-* [Retrospectiva](https://github.com/ELISAANGULO/Proyecto-App-Vinilos-Desarrollo-mobile)
+* [Sesiones síncronas](sesiones-sincronicas-sprint-1)
+* [Diseño arquitectonico](diseno-arquitectonico-1)
+* [Estrategia de pruebas](estrategia-pruebas-1)
+* [Resultado de estrategia de pruebas](resultado-estrategia-pruebas-1)
+* [Retrospectiva](retrospectiva-1)
 
 
 -------------------------------------
 #### SPRINT-2
-* [Sesiones síncronas](https://github.com/ELISAANGULO/Proyecto-App-Vinilos-Desarrollo-mobile)
-* [Diseño arquitectonico](https://github.com/ELISAANGULO/Proyecto-App-Vinilos-Desarrollo-mobile)
-* [Estrategia de pruebas](https://github.com/ELISAANGULO/Proyecto-App-Vinilos-Desarrollo-mobile)
-* [Resultado de estrategia de pruebas](https://github.com/ELISAANGULO/Proyecto-App-Vinilos-Desarrollo-mobile)
-* [Retrospectiva](https://github.com/ELISAANGULO/Proyecto-App-Vinilos-Desarrollo-mobile)
+* [Sesiones síncronas](sesiones-sincronicas-sprint-2)
+* [Diseño arquitectonico](diseno-arquitectonico-2)
+* [Estrategia de pruebas](estrategia-pruebas-2)
+* [Resultado de estrategia de pruebas](resultado-estrategia-pruebas-2)
+* [Retrospectiva](retrospectiva-2)
 
 -------------------------------------
 #### SPRINT-3
-* [Sesiones síncronas](https://github.com/ELISAANGULO/Proyecto-App-Vinilos-Desarrollo-mobile)
-* [Diseño arquitectonico](https://github.com/ELISAANGULO/Proyecto-App-Vinilos-Desarrollo-mobile)
-* [Estrategia de pruebas](https://github.com/ELISAANGULO/Proyecto-App-Vinilos-Desarrollo-mobile)
-* [Resultado de estrategia de pruebas](https://github.com/ELISAANGULO/Proyecto-App-Vinilos-Desarrollo-mobile)
-* [Retrospectiva](https://github.com/ELISAANGULO/Proyecto-App-Vinilos-Desarrollo-mobile)
+* [Sesiones síncronas](sesiones-sincronicas-sprint-3)
+* [Diseño arquitectonico](diseno-arquitectonico-3)
+* [Estrategia de pruebas](estrategia-pruebas-3)
+* [Resultado de estrategia de pruebas](resultado-estrategia-pruebas-3)
+* [Retrospectiva](retrospectiva-3)
 
 -------------------------------------
