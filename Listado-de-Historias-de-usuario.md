@@ -41,7 +41,7 @@
 ||||| Conexion backend y vista (MVVM) | nathanbelt23UniAndes|
 ||||| Pruebas funcionales | nathanbelt23UniAndes|
 ||||| Despliegue  | nathanbelt23UniAndes|
-| HU07 | Crear album| 5| 2 |Integración de la vista al modelo funcional en Figma| Todo el equipo| 
+| HU07 | Crear album| 7| 2 |Integración de la vista al modelo funcional en Figma| Todo el equipo| 
 ||||| Crear la vista crear album | Daniel |
 ||||| Integracion entre backend, modelo y vista | Daniel|
 ||||| Pruebas funcionales | Daniel|
