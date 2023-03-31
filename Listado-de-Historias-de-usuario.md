@@ -12,6 +12,12 @@
 ||||| Integración entre backend, modelo y vista | Camilo |
 ||||| Pruebas funcionales | Camilo |
 ||||| Pull Request de la rama feature a develop | Camilo |
+| HU02 | Consultar la información detallada de un álbum | 5 | 1 | Generación de la vista UI | Camilo | 
+||||| Integración de la vista al modelo funcional en Figma | Todo el equipo |
+||||| Obtener el detalle del álbum backend | Camilo |
+||||| Integración entre backend, modelo y vista | Camilo |
+||||| Pruebas funcionales | Camilo |
+||||| Pull Request de la rama feature a develop | Camilo |
 | HU05 | Consultar listad | 7| 1 |Consultar listado de coleccionistas| nathanbelt23UniAndes | 
 ||||| Integración de la vista al modelo funcional en Figma | Todo el equipo |
 ||||| Vista de consulta de colleccionistas | nathanbelt23UniAndes|
