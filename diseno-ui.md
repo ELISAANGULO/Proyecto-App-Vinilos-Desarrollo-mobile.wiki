@@ -2,7 +2,8 @@
 
 |ID|HU|UI|
 |----|---|---|
-|HU01|Consultar listado de albumnes|![image](https://user-images.githubusercontent.com/111469024/231016620-7ed2f03b-4ad0-4fce-aa35-a76b20a74321.png)|
+|HU01|Consultar listado de albumnes|![HU01](https://user-images.githubusercontent.com/111469024/231016620-7ed2f03b-4ad0-4fce-aa35-a76b20a74321.png)|
+|HU02|Consultar detalle de un albumn|![HU02](https://user-images.githubusercontent.com/111469024/231018207-9138bd30-f14d-4ecf-bd51-22f1aa2863f2.png)|
 |HU03|Consultar listado de artistas|![HU03](https://user-images.githubusercontent.com/65684643/229250051-7132d32b-6c96-4980-af90-fc9a02a04f5d.png)|
 |HU04|Consultar la información detallada de un artista|![HU04](https://user-images.githubusercontent.com/65684643/229250690-2ccfa8bc-0918-4a69-9ea0-6e6f894ec3ad.png)|
 |HU05|Consultar listado de coleccionistas|![imagen](https://user-images.githubusercontent.com/111519973/229263175-e7084110-e1c2-4bbe-9249-ca87fa1c989f.png)|
