@@ -23,7 +23,7 @@
 ||||| Crear la relación de la vista a los artistas | nathanbelt23UniAndes|
 ||||| Vista de consulta de artistas| Daniel|
 ||||| Crear integración del backend y el frontend para concatenar el modelo y la vista | nathanbelt23UniAndes|
-||||| Pruebas funcionales | Elisa|
+||||| Pruebas funcionales | Daniel|
 | HU04 | Consultar información detallada de los artistas | 5| 2 |Generar la vista de UI| Elisa| 
 ||||| Integración de la vista al modelo funcional en Figma | Todo el equipo |
 ||||| Obtener el detalle de los artistas desde el Backend | Elisa|
