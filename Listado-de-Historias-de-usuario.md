@@ -12,7 +12,7 @@
 ||||| Integración entre backend, modelo y vista | Camilo y Elisa   |
 ||||| Pruebas funcionales | Camilo |
 ||||| Pull Request de la rama feature a develop | Elisa |
-| HU02 | Consultar la información detallada de un álbum | 5 | 1 | Generación de la vista UI | Camilo | 
+| HU02 | Consultar la información detallada de un álbum | 5 | 2 | Generación de la vista UI | Camilo | 
 ||||| Integración de la vista al modelo funcional en Figma | Todo el equipo |
 ||||| Obtener el detalle del álbum backend | Camilo |
 ||||| Integración entre backend, modelo y vista | Camilo |
@@ -29,7 +29,7 @@
 ||||| Obtener el detalle de los artistas desde el Backend | Elisa|
 ||||| Crear integración del backend y el frontend para concatenar el modelo y la vista | Elisa|
 ||||| Pruebas funcionales | Elisa|
-| HU05 | Consultar listado de coleccionistas | 7| 1 |Consultar listado de coleccionistas| nathanbelt23UniAndes | 
+| HU05 | Consultar listado de coleccionistas | 7| 2 |Consultar listado de coleccionistas| nathanbelt23UniAndes | 
 ||||| Integración de la vista al modelo funcional en Figma | Todo el equipo |
 ||||| Vista de consulta de coleccionistas | nathanbelt23UniAndes|
 ||||| Conexion backend y vista (MVVM) | nathanbelt23UniAndes|
