@@ -9,7 +9,6 @@
 * [Product backlog](Listado-de-Historias-de-usuario)
 * [Diseño de UI](diseno-ui)
 * [Diseño de UI Interactivo](diseno-ui-interactivo)
-*  [Retrospectiva](retrospectiva-general)
 
 -------------------------------------
 #### SPRINT-1
