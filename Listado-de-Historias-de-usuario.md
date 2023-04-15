@@ -41,12 +41,12 @@
 ||||| Conexion backend y vista (MVVM) | Daniel|
 ||||| Pruebas funcionales | Daniel|
 ||||| Despliegue  | Daniel|
-| HU07 | Crear album| 7| 2 |Integración de la vista al modelo funcional en Figma| Todo el equipo| 
+| HU07 | Crear album| 7| 3 |Integración de la vista al modelo funcional en Figma| Todo el equipo| 
 ||||| Crear la vista crear album | Camilo y Elisa|
 ||||| Integracion entre backend, modelo y vista | Camilo y Elisa|
 ||||| Pruebas funcionales | Camilo y Elisa|
 ||||| Pull request de la rama feature a develop| Camilo y Elisa|
-| HU08 | Asociar tracks a un album| 5| 2 |Integración de la vista al modelo funcional en Figma| Todo el equipo| 
+| HU08 | Asociar tracks a un album| 5| 3 |Integración de la vista al modelo funcional en Figma| Todo el equipo| 
 ||||| Crear la vista asociar tracks a un album| Daniel y  nathanbelt23UniAndes |
 ||||| Crear la relación de la canción al album | Daniel y  nathanbelt23UniAndes|
 ||||| Integracion entre backend, modelo y vista | Daniel y  nathanbelt23UniAndes|
