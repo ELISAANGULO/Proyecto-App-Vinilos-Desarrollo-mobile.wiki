@@ -10,6 +10,7 @@
 * [Diseño de UI](diseno-ui)
 * [Diseño de UI Interactivo](diseno-ui-interactivo)
 * [Estimacion PHUS](estimacion)
+* [Retrospectiva](retrospectiva-1)
 
 -------------------------------------
 #### SPRINT-1
