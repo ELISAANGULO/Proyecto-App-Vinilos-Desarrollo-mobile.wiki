@@ -10,7 +10,7 @@
 * [Diseño de UI](diseno-ui)
 * [Diseño de UI Interactivo](diseno-ui-interactivo)
 * [Estimacion PHUS](estimacion)
-* [Retrospectiva](retrospectiva-1)
+* [Retrospectiva Inception](retrospectiva-inception)
 
 -------------------------------------
 #### SPRINT-1
@@ -19,7 +19,7 @@
 * [Diseño arquitectonico](diseno-arquitectonico-1)
 * [Estrategia de pruebas](estrategia-pruebas-1)
 * [Resultado de estrategia de pruebas](resultado-estrategia-pruebas-1)
-* [Retrospectiva](retrospectiva-1)
+* [Retrospectiva Sprint1](retrospectiva-sprint1)
 
 
 -------------------------------------
