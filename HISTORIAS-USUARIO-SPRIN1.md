@@ -1,3 +1,5 @@
+**HISTORIAS DE USUARIO COMPROMETIDAS EN EL SPRINT 1**
+
 | ID          | Historia de usuario | PHU | Sprint | Tareas | Responsable |
 | ----------- | ------------------- | --- | ------ | ------ | ----------- |
 | HU01 | Consultar Catalogo de álbumes | 5 | 1 | Generación de la vista UI | Camilo | 
