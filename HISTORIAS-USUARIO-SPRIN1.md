@@ -6,7 +6,6 @@
 ||||| Integración entre backend, modelo y vista | Camilo y Elisa   |
 ||||| Pruebas funcionales | Camilo |
 ||||| Pull Request de la rama feature a develop | Elisa |
-
 | HU03 | Consultar listado de artistas | 7| 1 |Consultar listado de artistas| | 
 ||||| Integración de la vista al modelo funcional en Figma | Todo el equipo |
 ||||| Crear la relación de la vista a los artistas | nathanbelt23UniAndes|
