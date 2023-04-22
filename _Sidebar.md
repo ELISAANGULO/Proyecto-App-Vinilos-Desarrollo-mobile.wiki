@@ -15,6 +15,7 @@
 -------------------------------------
 #### SPRINT-1
 * [Sesiones síncronas](sesiones-sincronicas-sprint-1)
+* [HISTORIAS USUARIO SPRIN1](HISTORIAS-USUARIO-SPRIN1)
 * [Diseño arquitectonico](diseno-arquitectonico-1)
 * [Estrategia de pruebas](estrategia-pruebas-1)
 * [Resultado de estrategia de pruebas](resultado-estrategia-pruebas-1)
