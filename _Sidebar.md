@@ -20,6 +20,7 @@
 * [Estrategia de pruebas](estrategia-pruebas-1)
 * [Resultado de estrategia de pruebas](resultado-estrategia-pruebas-1)
 * [Retrospectiva Sprint1](retrospectiva-sprint1)
+* [APK Vynils ](APK-Vynils)
 
 
 -------------------------------------
