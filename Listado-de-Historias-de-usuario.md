@@ -35,7 +35,7 @@
 ||||| Conexion backend y vista (MVVM) | nathanbelt23UniAndes|
 ||||| Pruebas funcionales | nathanbelt23UniAndes|
 ||||| Despliegue | nathanbelt23UniAndes|
-| HU06 | Consultar información coleccionista| 5| 2 |Consultar información detallado de coleccionista| nathanbelt23UniAndes | 
+| HU06 | Consultar información coleccionista| 5| 2 |Consultar información detallado de coleccionista|  | 
 ||||| Integración de la vista al modelo funcional en Figma | Todo el equipo |
 ||||| Vista de consulta de coleccionistas | Daniel|
 ||||| Conexion backend y vista (MVVM) | Daniel|
