@@ -26,6 +26,7 @@
 -------------------------------------
 #### SPRINT-2
 * [Sesiones síncronas](sesiones-sincronicas-sprint-2)
+* [Historias de usuario sprint 2](HISTORIAS-USUARIO-SPRIN2)
 * [Diseño arquitectonico](diseno-arquitectonico-2)
 * [Estrategia de pruebas](estrategia-pruebas-2)
 * [Resultado de estrategia de pruebas](resultado-estrategia-pruebas-2)
