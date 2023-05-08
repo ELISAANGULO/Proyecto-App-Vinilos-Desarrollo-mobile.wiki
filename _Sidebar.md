@@ -21,7 +21,7 @@
 * [Resultado de estrategia de pruebas](resultado-estrategia-pruebas-1)
 * [Retrospectiva Sprint1](retrospectiva-sprint1)
 * [APK Vynils ](APK-Vynils)
-
+* [Burn down Chart](burndown-sprint-1)
 
 -------------------------------------
 #### SPRINT-2
