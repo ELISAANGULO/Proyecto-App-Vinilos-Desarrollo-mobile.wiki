@@ -17,6 +17,8 @@ Se anexan a continuación los errores por este item
 ![imagen](https://user-images.githubusercontent.com/111519973/236973654-c7ce32fa-843f-4f97-8936-2645628da302.png)
 
 
-A continuación se anexa un ejemplo de como se realizo  
+A continuación se anexa un ejemplo de como se realizo, en este caso se muestra una clase que no se usa  
+
+![imagen](https://user-images.githubusercontent.com/111519973/236975030-b15613d3-26d4-4c3c-927d-4a82d7378911.png)
 
 
