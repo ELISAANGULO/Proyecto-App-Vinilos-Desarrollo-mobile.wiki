@@ -30,6 +30,7 @@
 * [Diseño arquitectonico](diseno-arquitectonico-2)
 * [Estrategia de pruebas](estrategia-pruebas-2)
 * [Resultado de estrategia de pruebas](resultado-estrategia-pruebas-2)
+* [Micro-optimizaciones](Micro-optimizaciones)
 * [Retrospectiva Sprint2](retrospectiva-2)
 
 -------------------------------------
