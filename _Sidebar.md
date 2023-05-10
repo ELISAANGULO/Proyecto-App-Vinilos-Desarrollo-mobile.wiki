@@ -32,7 +32,7 @@
 * [Resultado de estrategia de pruebas](resultado-estrategia-pruebas-2)
 * [buenas prácticas para consumo de memoria](buenas-prácticas-memoria)
 * [Micro-optimizaciones](Micro-optimizaciones)
-* [Como se evitar ANR](evitar-anr)
+* [Como se evito ANR](evitar-anr)
 * [Retrospectiva Sprint2](retrospectiva-2)
 
 
