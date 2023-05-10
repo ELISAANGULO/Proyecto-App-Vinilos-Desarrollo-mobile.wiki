@@ -1,6 +1,6 @@
 # Consumo de memoria
 
-Para este ejercicio y comprobar el uso de memoria se realizaron pruebas con Monkey  con el comando
+Para este ejercicio para comprobar el uso de memoria se realizaron pruebas con Monkey  con el comando
 adb shell monkey -p com.example.mobilevynils -v 10000     
 
 Al mismo tiempo utilizamos el profiler  para examinar el uso de la memoria  el enlace de las pruebas
