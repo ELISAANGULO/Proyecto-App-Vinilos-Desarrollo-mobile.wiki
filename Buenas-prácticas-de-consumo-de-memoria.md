@@ -14,6 +14,11 @@ A continuación se anexa las imágenes que demuestran el uso de la memoria
 
 Como se observa el usuario  de memoria, no pasa del  20 % de uso de la aplicación,  las pruebas  fueron  realizadas con las siguientes características
 
+En cuanto el consumo de energía se observa que el gasto fue ligero
+
+![imagen](https://github.com/ELISAANGULO/Proyecto-App-Vinilos-Desarrollo-mobile/assets/111519973/2fa95c57-768d-4857-857a-887dac8f8c0d)
+
+ 
 
 ![imagen](https://github.com/ELISAANGULO/Proyecto-App-Vinilos-Desarrollo-mobile/assets/111519973/be0ca6b0-a335-4cf6-988a-5dffc72e9d4c)
 
