@@ -35,7 +35,7 @@
 * [Micro-optimizaciones](Micro-optimizaciones)
 * [Como se evito ANR](evitar-anr)
 * [Retrospectiva Sprint2](retrospectiva-2)
-evitar-anr#uso-de-buenas-practicas-para--evitar-anr
+
 
 -------------------------------------
 #### SPRINT-3
