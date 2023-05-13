@@ -22,7 +22,7 @@
 * [Retrospectiva Sprint1](retrospectiva-sprint1)
 * [APK Vynils ](APK-Vynils)
 * [Burn down Chart](burndown-sprint-1)
-
+* [Reflexión Sprint 1](Reflexion-sprint-1)
 -------------------------------------
 #### SPRINT-2
 * [Sesiones síncronas](sesiones-sincronicas-sprint-2)
