@@ -31,11 +31,11 @@
 * [Estrategia de pruebas](estrategia-pruebas-2)
 * [Perfilamiento de la aplicación](Perfilamiento-Aplicacion)
 * [Resultado de estrategia de pruebas](resultado-estrategia-pruebas-2)
-* [buenas prácticas para consumo de memoria](buenas-prácticas-memoria)
+* [buenas prácticas para consumo de memoria](evitar-anr#uso-de-buenas-practicas-para--evitar-anr)
 * [Micro-optimizaciones](Micro-optimizaciones)
 * [Como se evito ANR](evitar-anr)
 * [Retrospectiva Sprint2](retrospectiva-2)
-
+evitar-anr#uso-de-buenas-practicas-para--evitar-anr
 
 -------------------------------------
 #### SPRINT-3
