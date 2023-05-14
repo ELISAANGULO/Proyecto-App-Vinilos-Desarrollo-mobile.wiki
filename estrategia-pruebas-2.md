@@ -1,1 +1,4 @@
 
+# ESTRATEGIA DE PRUEBAS SPRINT 2
+
+[DISEÑO ARQUITECTONICO.pdf](https://github.com/ELISAANGULO/Proyecto-App-Vinilos-Desarrollo-mobile/files/11470977/DISENO.ARQUITECTONICO.pdf)
