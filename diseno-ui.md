@@ -2,7 +2,7 @@
 
 |ID|HU|UI|
 |----|---|---|
-|HU01|Consultar listado de álbumes|![image](https://user-images.githubusercontent.com/111469024/231042028-591ea97e-97f9-48c9-9a15-942c3c553e95.png)|
+|HU01|Consultar listado de álbumes|![listadoAlbum](https://github.com/ELISAANGULO/Proyecto-App-Vinilos-Desarrollo-mobile/assets/65684643/c10e99a4-f390-478c-8aaf-c4b338ae3974)|
 |HU02|Consultar detalle de un álbum|![albumdetail](https://github.com/ELISAANGULO/Proyecto-App-Vinilos-Desarrollo-mobile/assets/65684643/68d3eb34-b336-4f2d-b581-e5807e26bb8f)|
 |HU03|Consultar listado de artistas|![HU03](https://user-images.githubusercontent.com/65684643/229250051-7132d32b-6c96-4980-af90-fc9a02a04f5d.png)|
 |HU04|Consultar la información detallada de un artista|![HU04](https://user-images.githubusercontent.com/65684643/229250690-2ccfa8bc-0918-4a69-9ea0-6e6f894ec3ad.png)|
