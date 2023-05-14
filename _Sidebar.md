@@ -16,7 +16,7 @@
 #### SPRINT-1
 * [Sesiones síncronas](sesiones-sincronicas-sprint-1)
 * [Historias de usuario sprint 1](HISTORIAS-USUARIO-SPRIN1)
-* [Diseño arquitectonico](diseno-arquitectonico-1)
+* [Diseño arquitectonico Sprint 1](diseno-arquitectonico-1)
 * [Estrategia de pruebas](estrategia-pruebas-1)
 * [Resultado de estrategia de pruebas](resultado-estrategia-pruebas-1)
 * [Retrospectiva Sprint1](retrospectiva-sprint1)
@@ -27,7 +27,7 @@
 #### SPRINT-2
 * [Sesiones síncronas](sesiones-sincronicas-sprint-2)
 * [Historias de usuario sprint 2](HISTORIAS-USUARIO-SPRIN2)
-* [Diseño arquitectonico](diseno-arquitectonico-2)
+* [Diseño arquitectonico Sprint 2](diseno-arquitectonico-2)
 * [Estrategia de pruebas](estrategia-pruebas-2)
 * [Perfilamiento de la aplicación](Perfilamiento-Aplicacion)
 * [Resultado de estrategia de pruebas](resultado-estrategia-pruebas-2)
