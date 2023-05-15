@@ -29,7 +29,6 @@
 * [Historias de usuario sprint 2](HISTORIAS-USUARIO-SPRIN2)
 * [Diseño arquitectonico Sprint 2](diseno-arquitectonico-2)
 * [Estrategia de pruebas](estrategia-pruebas-2)
-* [Resultado de estrategia de pruebas](resultado-estrategia-pruebas-2)
 * [Buenas prácticas para consumo de memoria](evitar-anr#uso-de-buenas-practicas-para--evitar-anr)
 * [Micro-optimizaciones](Micro-optimizaciones)
 * [Como se evito ANR](evitar-anr)
