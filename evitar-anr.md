@@ -9,7 +9,7 @@ adb shell monkey -p com.example.mobilevynils -v 10000
 
 Al mismo tiempo utilizamos el profiler  para examinar el uso de la memoria  el enlace de las pruebas
 
-[Video de test](https://www.youtube.com/watch?v=IIgQcWrii4o)
+[Video de test](https://uniandes-my.sharepoint.com/personal/c_guevarat_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fc%5Fguevarat%5Funiandes%5Fedu%5Fco%2FDocuments%2FGrabaciones%2FTestMemoryVynils%2Ewebm)
 
 
 A continuación se anexa las imágenes que demuestran el uso de la memoria
