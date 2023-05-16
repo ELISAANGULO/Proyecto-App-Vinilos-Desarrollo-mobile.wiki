@@ -38,6 +38,7 @@
 -------------------------------------
 #### SPRINT-3
 * [Sesiones síncronas](sesiones-sincronicas-sprint-3)
+* [Historias de usuario sprint 3](HISTORIAS-USUARIO-SPRIN3)
 * [Diseño arquitectonico](diseno-arquitectonico-3)
 * [Estrategia de pruebas](estrategia-pruebas-3)
 * [Resultado de estrategia de pruebas](resultado-estrategia-pruebas-3)
