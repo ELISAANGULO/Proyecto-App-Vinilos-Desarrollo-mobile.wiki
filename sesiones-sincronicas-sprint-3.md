@@ -6,4 +6,4 @@ Se realiza la sesión de planning, se anexa el link correspondiente de la grabac
 
 ## Semana 8
 
-Se realiza la sesión de planning, se anexa el link correspondiente de la grabación: [SPRINT 3]
+Se realiza la sesión de planning, se anexa el link correspondiente de la grabación: 
