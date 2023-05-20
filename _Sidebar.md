@@ -46,7 +46,6 @@
 * [Resultado de estrategia de pruebas Sprint 3](resultado-estrategia-pruebas-3)
 * [Retrospectiva Sprint 2](retrospectiva-3)
 * [Reflexión de la estimación Sprint 2](reflexion-Sprint-2)
-* [Grafica velocidad Sprint 2](burndown-sprint-2)
 * [Micro-optimizaciones Sprint 3](Micro-optimizaciones-Sprint-3)
 * [ANR-Accesibilidad](ANR-Accesibilidad)
 * [Reporte-Perfilamiento](Reporte-Perfilamiento)
