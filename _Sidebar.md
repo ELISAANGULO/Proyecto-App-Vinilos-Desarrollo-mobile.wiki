@@ -32,7 +32,7 @@
 * [Buenas prácticas para consumo de memoria](evitar-anr#uso-de-buenas-practicas-para--evitar-anr)
 * [Micro-optimizaciones](Micro-optimizaciones)
 * [Como se evito ANR](evitar-anr)
-* [Retrospectiva Sprint2](retrospectiva-2)
+
 
 
 -------------------------------------
