@@ -9,7 +9,7 @@ En esta imagen se encuentra contenido el diseño arquitectónico para el aplicat
 ![image](https://github.com/ELISAANGULO/Proyecto-App-Vinilos-Desarrollo-mobile/assets/65684643/2ebcf53c-f941-45dc-9443-8bf323525143)
 
 # DIAGRAMA DE CONTEXTO SPRINT 2
-![Diagrama contexto](https://github.com/ELISAANGULO/Proyecto-App-Vinilos-Desarrollo-mobile/assets/65684643/9d8292c2-9fa2-4ea1-8b53-237f08997725)
+![Diagrama contexto Sprint 3](https://github.com/ELISAANGULO/Proyecto-App-Vinilos-Desarrollo-mobile/assets/65684643/0be6f27a-99bf-4214-bd44-b9539ecb1b15)
 
 # DIAGRAMA DE BASE DE DATOS SPRINT 2
 ![image](https://github.com/ELISAANGULO/Proyecto-App-Vinilos-Desarrollo-mobile/assets/65684643/91513a24-61b8-4d11-9d83-f60bfa9585bd)
