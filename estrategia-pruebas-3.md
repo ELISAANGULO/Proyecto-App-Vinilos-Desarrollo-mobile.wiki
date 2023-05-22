@@ -1,0 +1,3 @@
+# ESTRATEGIA DE PRUEBAS SPRINT 3
+
+[ESTRATEGIA DE PRUEBAS SPRINT 3.pdf](https://github.com/ELISAANGULO/Proyecto-App-Vinilos-Desarrollo-mobile/files/11536875/ESTRATEGIA.DE.PRUEBAS.SPRINT.3.pdf)
