@@ -5,7 +5,7 @@ En esta imagen se encuentra contenido el diseño arquitectónico para el aplicat
 
 ![Modelo de arquitectura Sprint 3](https://github.com/ELISAANGULO/Proyecto-App-Vinilos-Desarrollo-mobile/assets/65684643/43eca5e0-2d35-41b5-8d18-b3918cf4beb2)
 
-# DIAGRAMA DE COMPONENTES SPRINT 2
+# DIAGRAMA DE COMPONENTES SPRINT 3
 ![image](https://github.com/ELISAANGULO/Proyecto-App-Vinilos-Desarrollo-mobile/assets/65684643/2ebcf53c-f941-45dc-9443-8bf323525143)
 
 # DIAGRAMA DE CONTEXTO SPRINT 2
