@@ -34,7 +34,7 @@
 * [Como se evito ANR](evitar-anr)
 * [Retrospectiva Sprint 2](retrospectiva-sprint2)
 * [Burn down Chart Sprint 2](burndown-sprint-2)
-
+* [Reflexión de la estimación Sprint 2](reflexion-Sprint-2)
 
 
 -------------------------------------
@@ -44,7 +44,6 @@
 * [Diseño arquitectonico Sprit 3](diseno-arquitectonico-3)
 * [Estrategia de pruebas Sprint 3](estrategia-pruebas-3)
 * [Resultado de estrategia de pruebas Sprint 3](resultado-estrategia-pruebas-3)
-* [Retrospectiva Sprint 2](retrospectiva-3)
 * [Reflexión de la estimación Sprint 2](reflexion-Sprint-2)
 * [Micro-optimizaciones Sprint 3](Micro-optimizaciones-Sprint-3)
 * [ANR-Accesibilidad](ANR-Accesibilidad)
