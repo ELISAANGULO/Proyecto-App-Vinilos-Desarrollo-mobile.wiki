@@ -44,6 +44,7 @@
 * [Diseño arquitectonico Sprit 3](diseno-arquitectonico-3)
 * [Estrategia de pruebas Sprint 3](estrategia-pruebas-3)
 * [Reflexión de la estimación Sprint 2](reflexion-Sprint-2)
+* [Buenas prácticas para consumo de memoria sprint3](uso-de-buenas-practicas-para--evitar-anr)
 * [Micro-optimizaciones Sprint 3](Micro-optimizaciones-Sprint-3)
 * [ANR-Accesibilidad](ANR-Accesibilidad)
 * [Reporte-Perfilamiento](Reporte-Perfilamiento)
